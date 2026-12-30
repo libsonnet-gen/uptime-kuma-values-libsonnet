@@ -1,0 +1,10 @@
+{
+  "description": "uptime-kuma Helm values jsonnet library",
+  "type": "helm",
+  "discover": {
+    "type": "helm",
+    "chart": "uptime-kuma",
+    "repo": "https://dirsigler.github.io/uptime-kuma-helm",
+    "versionLimit": 4
+  }
+}
